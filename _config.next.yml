@@ -1,0 +1,19 @@
+# NexT 主題設定（只放覆寫預設值的項目）
+# 完整選項請參考 node_modules/hexo-theme-next/_config.yml
+# 文件：https://theme-next.js.org/docs/
+
+# 外觀
+scheme: Gemini
+darkmode: true
+
+# 導覽選單
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+
+# 站內搜尋（搭配 hexo-generator-searchdb）
+local_search:
+  enable: true
