@@ -1,19 +1,19 @@
 :root {
-  --body-bg-color: #eee;
-  --content-bg-color: #fff;
+  --body-bg-color: #eef2f1;
+  --content-bg-color: rgba(255,255,255,0.88);
   --card-bg-color: #f5f5f5;
   --text-color: #555;
   --selection-bg: #262a30;
   --selection-color: #eee;
   --blockquote-color: #666;
   --link-color: #555;
-  --link-hover-color: #222;
+  --link-hover-color: #0f766e;
   --brand-color: #fff;
   --brand-hover-color: #fff;
   --table-row-odd-bg-color: #f9f9f9;
   --table-row-hover-bg-color: #f5f5f5;
   --menu-item-bg-color: #f5f5f5;
-  --theme-color: #222;
+  --theme-color: #0f766e;
   --btn-default-bg: #fff;
   --btn-default-color: #555;
   --btn-default-border-color: #555;
@@ -28,21 +28,21 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --body-bg-color: #282828;
-    --content-bg-color: #333;
-    --card-bg-color: #555;
+    --body-bg-color: #101312;
+    --content-bg-color: rgba(29,34,33,0.87);
+    --card-bg-color: #2a3130;
     --text-color: #ccc;
     --selection-bg: #bbb;
     --selection-color: #333;
     --blockquote-color: #bbb;
     --link-color: #ccc;
-    --link-hover-color: #eee;
+    --link-hover-color: #7fd6cb;
     --brand-color: #ddd;
     --brand-hover-color: #ddd;
     --table-row-odd-bg-color: #282828;
     --table-row-hover-bg-color: #363636;
-    --menu-item-bg-color: #555;
-    --theme-color: #222;
+    --menu-item-bg-color: rgba(94,200,188,0.12);
+    --theme-color: #14312e;
     --btn-default-bg: #222;
     --btn-default-color: #ccc;
     --btn-default-border-color: #555;
@@ -1125,7 +1125,7 @@ pre code {
 .pagination .page-number.current {
   background: #ccc;
   border-color: #ccc;
-  color: var(--content-bg-color);
+  color: var(--body-bg-color);
 }
 .pagination {
   border-top: 1px solid #eee;
@@ -1381,7 +1381,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #6038ff;
+    background: #e56063;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -1447,7 +1447,7 @@ pre code {
   }
 }
 .sidebar-toggle:hover .toggle-line {
-  background: #fc6423;
+  background: #2a9d8f;
 }
 @media (any-hover: hover) {
   body:not(.sidebar-active) .sidebar-toggle:hover :first-child {
@@ -1506,13 +1506,13 @@ pre code {
 }
 .sidebar-toc-active .sidebar-nav-toc,
 .sidebar-overview-active .sidebar-nav-overview {
-  border-bottom-color: #fc6423;
-  color: #fc6423;
+  border-bottom-color: #2a9d8f;
+  color: #2a9d8f;
   transition-delay: 0.2s;
 }
 .sidebar-toc-active .sidebar-nav-toc:hover,
 .sidebar-overview-active .sidebar-nav-overview:hover {
-  color: #fc6423;
+  color: #2a9d8f;
 }
 .sidebar-panel-container {
   align-items: start;
@@ -1618,14 +1618,14 @@ pre code {
   visibility: unset;
 }
 .post-toc .nav .active > a {
-  border-bottom-color: #fc6423;
-  color: #fc6423;
+  border-bottom-color: #2a9d8f;
+  color: #2a9d8f;
 }
 .post-toc .nav .active-current > a {
-  color: #fc6423;
+  color: #2a9d8f;
 }
 .post-toc .nav .active-current > a:hover {
-  color: #fc6423;
+  color: #2a9d8f;
 }
 .site-author-image {
   border: 1px solid #eee;
@@ -1840,7 +1840,7 @@ pre code {
   }
 }
 .back-to-top:hover {
-  color: #fc6423;
+  color: #2a9d8f;
 }
 .back-to-top.back-to-top-on {
   bottom: 30px;
@@ -2291,17 +2291,17 @@ pre code {
 }
 .reward-container button {
   background: transparent;
-  color: #fc6423;
+  color: #2a9d8f;
   cursor: pointer;
   line-height: 2;
   padding: 0 15px;
-  border: 2px solid #fc6423;
+  border: 2px solid #2a9d8f;
   border-radius: 2px;
   outline: 0;
   vertical-align: text-top;
 }
 .reward-container button:hover {
-  background: #fc6423;
+  background: #2a9d8f;
   color: #fff;
 }
 .post-reward {
@@ -2845,14 +2845,14 @@ header.header {
 }
 .sub-menu .menu-item a:hover {
   background: transparent;
-  color: #fc6423;
+  color: #2a9d8f;
 }
 .sub-menu .menu-item-active {
-  border-bottom-color: #fc6423;
-  color: #fc6423;
+  border-bottom-color: #2a9d8f;
+  color: #2a9d8f;
 }
 .sub-menu .menu-item-active:hover {
-  border-bottom-color: #fc6423;
+  border-bottom-color: #2a9d8f;
 }
 @media (min-width: 992px) {
   .sidebar {
@@ -2980,10 +2980,10 @@ header.header {
 }
 .post-body h1,
 .post-body h2 {
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #eef2f1;
 }
 .post-body h3 {
-  border-bottom: 1px dotted #eee;
+  border-bottom: 1px dotted #eef2f1;
 }
 @media (min-width: 768px) and (max-width: 991px) {
   .main-inner {
@@ -3012,4 +3012,40 @@ header.header {
   .comments {
     padding: 10px 12px;
   }
+}
+:root {
+  --bg-line: 40, 80, 76;
+  --bg-dot: 40, 90, 84;
+  --bg-signal: 15, 140, 128;
+  --bg-strength: 0.9;
+  --accent: #0f766e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-line: 150, 190, 184;
+    --bg-dot: 200, 220, 216;
+    --bg-signal: 94, 214, 200;
+    --bg-strength: 1;
+    --accent: #6cc9bd;
+  }
+}
+#bg-geometry {
+  height: 100%;
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: -1;
+}
+@media print {
+  #bg-geometry {
+    display: none;
+  }
+}
+.post-body a:not(.btn):not(.headerlink):not(.fancybox) {
+  color: var(--accent);
+}
+.post-body a:not(.btn):not(.headerlink):not(.fancybox):hover {
+  color: var(--link-hover-color);
 }
