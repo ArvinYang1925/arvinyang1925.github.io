@@ -17,3 +17,14 @@ menu:
 # 站內搜尋（搭配 hexo-generator-searchdb）
 local_search:
   enable: true
+
+# 主色（網站標題區塊、手機瀏覽器網址列）
+theme_color:
+  light: "#0f766e"
+  dark: "#14312e"
+
+# 自訂樣式與背景動畫
+custom_file_path:
+  variable: source/_data/variables.styl
+  style: source/_data/styles.styl
+  bodyEnd: source/_data/body-end.njk

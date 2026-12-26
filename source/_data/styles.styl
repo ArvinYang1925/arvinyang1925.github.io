@@ -1,0 +1,41 @@
+// ---- 背景幾何動畫（程式在 source/js/bg-geometry.js） ----
+:root {
+  --bg-line: 40, 80, 76;
+  --bg-dot: 40, 90, 84;
+  --bg-signal: 15, 140, 128;
+  --bg-strength: .9;
+  --accent: #0f766e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-line: 150, 190, 184;
+    --bg-dot: 200, 220, 216;
+    --bg-signal: 94, 214, 200;
+    --bg-strength: 1;
+    --accent: #6cc9bd;
+  }
+}
+
+#bg-geometry {
+  height: 100%;
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: -1;
+
+  @media print {
+    display: none;
+  }
+}
+
+// ---- 青綠主色 ----
+.post-body a:not(.btn):not(.headerlink):not(.fancybox) {
+  color: var(--accent);
+
+  &:hover {
+    color: var(--link-hover-color);
+  }
+}
