@@ -4,6 +4,8 @@ title: Day 5 - TypeScript 核心語法 (3)：interface、type、generics
 date: 2025-09-19 20:11:50
 tags:
   - TypeScript
+categories:
+  - iThome 鐵人賽
 ---
 
 昨天我們介紹了 **Union** 和 **Enum**，今天要進一步學習如何用 **Interface、Type、Generics** 來讓程式更有結構、更可重用。

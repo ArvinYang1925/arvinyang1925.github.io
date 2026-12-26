@@ -4,6 +4,8 @@ title: Day 2 - 為什麼要用 TypeScript 開發 Node.js？（價值、趨勢）
 date: 2025-09-16 10:36:28
 tags:
   - TypeScript
+categories:
+  - iThome 鐵人賽
 ---
 
 在開始之前，先讓我們來談談今天的主角 —— **TypeScript**。

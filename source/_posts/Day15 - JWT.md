@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Tools
+categories:
+  - iThome 鐵人賽
 ---
 
 到目前為止，我們的 TodoList API 已經能跑起來，還能把資料存進資料庫。

@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - AWS
+categories:
+  - iThome 鐵人賽
 ---
 
 ## 前情提要

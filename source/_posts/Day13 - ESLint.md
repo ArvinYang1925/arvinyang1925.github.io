@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Tools
+categories:
+  - iThome 鐵人賽
 ---
 
 ## ESLint 的歷史與簡介

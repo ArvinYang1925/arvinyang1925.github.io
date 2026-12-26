@@ -7,6 +7,8 @@ tags:
   - Node.js
   - Render
   - pgSQL
+categories:
+  - iThome 鐵人賽
 ---
 
 ## 前言 - 什麼是資料庫？

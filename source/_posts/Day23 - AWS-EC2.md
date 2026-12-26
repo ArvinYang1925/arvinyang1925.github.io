@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - AWS
+categories:
+  - iThome 鐵人賽
 ---
 
 > 跟著 AWS 官方引導，從零啟動第一台雲端主機！

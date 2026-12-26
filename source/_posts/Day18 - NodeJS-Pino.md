@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Tools
+categories:
+  - iThome 鐵人賽
 ---
 
 ## 前言

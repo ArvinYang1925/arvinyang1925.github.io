@@ -4,6 +4,8 @@ title: Day 1 - Typescript + Node.js 系列藍圖
 date: 2025-09-15 11:26:27
 tags:
   - TypeScript
+categories:
+  - iThome 鐵人賽
 ---
 
 ![](https://github.com/ArvinYang1925/iThome-2025/blob/main/images/Day1/TypeScriptNode.png?raw=true)

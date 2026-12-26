@@ -5,6 +5,8 @@ date: 2025-09-20 20:26:24
 tags:
   - TypeScript
   - Node.js
+categories:
+  - iThome 鐵人賽
 ---
 
 昨天我們聊了很多概念，今天開始要**動手實作**啦！💻

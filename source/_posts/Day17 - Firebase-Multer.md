@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Tools
+categories:
+  - iThome 鐵人賽
 ---
 
 昨天我們完成了 **Firebase Storage 的環境設定**：

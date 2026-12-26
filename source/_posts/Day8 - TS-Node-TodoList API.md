@@ -5,6 +5,8 @@ date: 2025-09-22 15:14:15
 tags:
   - TypeScript
   - Node.js
+categories:
+  - iThome 鐵人賽
 ---
 
 在學習 **Express + TypeScript + TypeORM** 的過程中，`TodoList API` 是非常適合新手上手的練習案例。

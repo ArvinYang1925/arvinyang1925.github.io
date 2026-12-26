@@ -4,6 +4,8 @@ title: Day 3 - TypeScript 核心語法 (1)：型別系統與核心
 date: 2025-09-17 20:48:03
 tags:
   - TypeScript
+categories:
+  - iThome 鐵人賽
 ---
 
 前兩天我們介紹了 TypeScript 的背景與價值，今天要開始動手寫程式碼，從最常見的 **基本型別** 與 **型別推斷 / 型別註記** 講起。

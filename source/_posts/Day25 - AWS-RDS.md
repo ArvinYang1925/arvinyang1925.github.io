@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - AWS
+categories:
+  - iThome 鐵人賽
 ---
 
 > EC2 能架網站，那資料庫呢？

@@ -22,7 +22,6 @@ fullPage: true
 
 ## 聯絡方式
 
-- **Email**: arvin.yang@example.com
 - **LinkedIn**: [Arvin Yang](https://www.linkedin.com/in/arvin-yang)
 
 感謝您的閱讀！

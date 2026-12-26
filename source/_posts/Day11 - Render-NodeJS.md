@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Render
+categories:
+  - iThome 鐵人賽
 ---
 
 昨天我們完成了部署的前置作業，今天當然要來實戰部署啦！這篇文章會帶你一步步把 Node.js + TypeScript 專案部署到 **Render**，並驗證 API 是否能正常運作。

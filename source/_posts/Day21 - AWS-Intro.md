@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - AWS
+categories:
+  - iThome 鐵人賽
 ---
 
 ![](https://github.com/ArvinYang1925/iThome-2025/blob/main/images/Day21-AWS-Intro/1-AWS.jpeg?raw=true)

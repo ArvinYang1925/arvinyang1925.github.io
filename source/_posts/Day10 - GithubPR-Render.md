@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Render
+categories:
+  - iThome 鐵人賽
 ---
 
 ## Render 服務簡介

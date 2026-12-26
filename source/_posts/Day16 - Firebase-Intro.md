@@ -6,6 +6,8 @@ tags:
   - TypeScript
   - Node.js
   - Tools
+categories:
+  - iThome 鐵人賽
 ---
 
 在前幾天，我們的 API 主要處理「資料」的 CRUD。

@@ -4,6 +4,8 @@ title: Day 4 - TypeScript 核心語法 (2)：union、enum
 date: 2025-09-18 13:34:26
 tags:
   - TypeScript
+categories:
+  - iThome 鐵人賽
 ---
 
 昨天我們介紹了基本型別，今天要進一步學會 **Union Type（聯合型別）** 和 **Enum（列舉）**。
